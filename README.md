@@ -145,7 +145,7 @@ Research Map - <研究主题> - <YYYY-MM-DD>
 
 ## 🚧 作品边界
 
-第一版明确不做这些事情：
+这个思维工具明确不做这些事情：
 
 - 自动跑训练
 - 自动调参
@@ -158,9 +158,8 @@ Research Map - <研究主题> - <YYYY-MM-DD>
 - 实用性：直接解决科研讨论常见的结构化不足问题
 - 创新性：不是“回答问题”，而是“攻击问题设定本身”
 - 技术可行性：完全基于现有飞书 CLI 文档与知识库能力
-- 可复用性：通过 `SKILL.md` 封装，可被 agent 反复调用
+- 可复用性：通过 [SKILL.md](skills/lark-research-map/SKILL.md) 封装，可被 agent 反复调用
 
-- Skill 定义见 [SKILL.md](skills/lark-research-map/SKILL.md)
 
 ## 📄 License
 
